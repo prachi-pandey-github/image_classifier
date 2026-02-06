@@ -1,0 +1,32 @@
+{
+  "report": {
+    "total_images": 4,
+    "objects": 1,
+    "junk": 3,
+    "errors": 0,
+    "object_percentage": 25.0,
+    "junk_percentage": 75.0
+  },
+  "detailed_results": [
+    {
+      "image": "page1_img1.jpeg",
+      "classification": "object",
+      "raw_response": "object"
+    },
+    {
+      "image": "page1_img2.jpeg",
+      "classification": "junk",
+      "raw_response": "junk"
+    },
+    {
+      "image": "page1_img3.jpeg",
+      "classification": "junk",
+      "raw_response": "junk"
+    },
+    {
+      "image": "page1_img4.jpeg",
+      "classification": "junk",
+      "raw_response": "junk"
+    }
+  ]
+}
